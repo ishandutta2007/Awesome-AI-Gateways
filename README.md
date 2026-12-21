@@ -152,6 +152,15 @@ The global AI Gateway, LLM routing, and API proxy market is estimated to expand 
 - **[DaoXE](https://github.com/seven7763/DaoXE-AI)** [![Stars](https://img.shields.io/github/stars/seven7763/DaoXE-AI?style=social&color=white)](https://github.com/seven7763/DaoXE-AI/stargazers) 🔌  
   Multi-model multi-protocol AI API gateway for developers (Chat Completions, Responses, Anthropic Messages, image-compatible endpoints)
 
+- **[LLM Router (`llm-router-go`)](https://github.com/Askeban/llm-router-go)** [![Stars](https://img.shields.io/github/stars/Askeban/llm-router-go?style=social&color=white)](https://github.com/Askeban/llm-router-go/stargazers) ⚡  
+  Open-source (Apache-2.0) single-binary Go OpenAI-compatible LLM router with a 713ns zero-regex complexity scorer, KV-cache break-even switching, 0.15ms exact caching, failover, USD budgets, and taint-aware VPC pinning.
+
+- **[Veilgate](https://github.com/Askeban/veilgate-secure-gateway)** [![Stars](https://img.shields.io/github/stars/Askeban/veilgate-secure-gateway?style=social&color=white)](https://github.com/Askeban/veilgate-secure-gateway/stargazers) 🔐  
+  Open-source (Apache-2.0) zero-trust enterprise MCP gateway in Go with OIDC/OAuth 2.1, SPIFFE/SPIRE mTLS, ~1.1µs in-process CEL RBAC, RFC 8693 token exchange, SHA-256 tool pinning, and Streamable HTTP/SSE/stdio support.
+
+- **[Taintwall](https://github.com/Askeban/taintwall)** [![Stars](https://img.shields.io/github/stars/Askeban/taintwall?style=social&color=white)](https://github.com/Askeban/taintwall/stargazers) 🛡️  
+  Open-source (Apache-2.0) single-binary Go runtime information-flow firewall for LLM + MCP agents with deterministic taint tracking, wire-level secret virtualization (`«sec:...»`), dual enforcement, and EU AI Act Art. 12 audit DAGs.
+
 ### 📦 Additional Strong Open-Source Options
 
 - **[Dify](https://github.com/langgenius/dify)** [![Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers) — AI app platform with built-in model routing and gateway.
